@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "taci-toolkit"
+version = "1.0.0"
+description = "TACI Operations Runbook Validator and Incident Severity Triage Toolkit"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+taci-cli = "taci_toolkit.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["taci_toolkit*"]
